@@ -17,6 +17,7 @@ Este SRS esta dirigido a:
 |Equpido de desarrollo|Para una implementacion detallada|
 |Equipo de soporte tecnico|Para comprender la funcionalidad del sistema|
 |Clientes y Agentes|Para conocer la funcionalidad que tendran disponible|
+|------|-----------|
 Se recomienda una lectura secuencial es decir, comenzando por el numeral 1 hasta terminal en el numeral 5. 
 
 ## 1.4 Alcance del producto.
