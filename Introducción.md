@@ -24,9 +24,12 @@ Se recomienda una lectura secuencial es decir, comenzando por el numeral 1 hasta
 La "Aplicación de Registro y Seguimiento de Reclamos" tiene como objetivo proporcionar un medio eficiente para que los clientes registren, sigan y reciban actualizaciones sobre sus reclamos o solicitudes. Permitirá a la empresa administrar, priorizar y resolver reclamos de manera efectiva, mejorando la experiencia del cliente y la eficiencia operativa. El software incluirá funcionalidades como registro de reclamos, adjuntar evidencias, asignación de reclamos a agentes, seguimiento en tiempo real, generación de reportes y comunicación continua entre cliente y empresa.
 
 ## 1.5 Referencias.
+A continuacion se presentan las refencias implementadas en este documento: 
 * Manual de Estándares de Documentación de Requerimientos IEEE 830-1998.
 * Guía de Buenas Prácticas de Atención al Cliente.
 * Políticas internas de la empresa sobre manejo de información sensible.
 
 
 
+
+> 
