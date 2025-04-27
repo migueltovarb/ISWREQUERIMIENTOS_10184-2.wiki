@@ -10,12 +10,10 @@ El sistema permitirá a los clientes registrar solicitudes o reclamos relacionad
 ## 1.3 Audiencia destinada y sugerencias de lectura.
 Este SRS esta dirigido a: 
 
-|Nombre|descripción|
-|------|-----------|
-|Gerentes del proyecto|Planificacion y asignacion de tareas|
-|Equpido de desarrollo|Para una implementacion detallada|
-|Equipo de soporte tecnico|Para comprender la funcionalidad del sistema|
-|Clientes y Agentes|Para conocer la funcionalidad que tendran disponible|
+1. Gerentes del proyecto
+2. Equipo de desarrollo
+3. Equipo de soporte técnico
+4. Clientes y Agentes
 
 Se recomienda una lectura secuencial es decir, comenzando por el numeral 1 hasta terminal en el numeral 5. 
 
