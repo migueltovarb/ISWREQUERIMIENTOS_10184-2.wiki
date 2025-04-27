@@ -42,3 +42,4 @@ Notificaciones y Comunicación:
 * Chat en vivo integrado.
 * API para conectarse a otros sistemas corporativos.
 
+DIAGRAMA DE 
