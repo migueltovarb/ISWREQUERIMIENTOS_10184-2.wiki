@@ -42,4 +42,14 @@ Notificaciones y Comunicación:
 * Chat en vivo integrado.
 * API para conectarse a otros sistemas corporativos.
 
-DIAGRAMA DE 
+### DIAGRAMA DE CLASES 
+
+# 2.3 Clases de usuario y características
+A continuación se muestra una tabla donde se especifican los usuarios que interactúan con el sistema y sus características  
+
+|NOMBRE|CARACTERISTICA|
+|------|--------------|
+|Clientes|usuario finales que interactuar con el sistema (hacen reclamos y sugerencias)|
+|Administradores| controlan el flujo de reclamos y quejas dentro del sistema| 
+|Dueños|Dueños del producto (Tienen acceso a todo el sistema| 
+
