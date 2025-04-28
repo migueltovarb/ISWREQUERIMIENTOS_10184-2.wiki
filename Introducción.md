@@ -13,7 +13,7 @@ Este SRS esta dirigido a:
 1. Gerentes del proyecto
 2. Equipo de desarrollo
 3. Equipo de soporte técnico
-4. Clientes y Agentes
+4. Clientes y Administradores
 
 Se recomienda una lectura secuencial es decir, comenzando por el numeral 1 hasta terminal en el numeral 5. 
 
