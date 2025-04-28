@@ -4,7 +4,8 @@ El sistema permitirá a los clientes registrar solicitudes o reclamos relacionad
 
 ## 1.2 Convenciones del documento.
 * Los términos importantes se marcarán en negrita.
-* Los identificadores de requisitos funcionales (RF) y no funcionales (RNF) seguirán el formato RFx y RNFx.
+* Los identificadores de requisitos funcionales (RF) y no funcionales (RNF) seguirán el formato RF-x y RNF-x.
+* Los identificadores de historias de usuario serán HU-x
 * Los flujos de interacción entre los usuarios y el sistema se describirán en términos de historias de usuario.
 
 ## 1.3 Audiencia destinada y sugerencias de lectura.
