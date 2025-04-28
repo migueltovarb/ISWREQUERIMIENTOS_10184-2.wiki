@@ -43,6 +43,8 @@ Notificaciones y Comunicación:
 * API para conectarse a otros sistemas corporativos.
 
 ### DIAGRAMA DE CLASES 
+![image](https://github.com/user-attachments/assets/136c5ecb-ab4b-455b-87b9-1cf06fa97699)
+
 
 # 2.3 Clases de usuario y características
 A continuación se muestra una tabla donde se especifican los usuarios que interactúan con el sistema y sus características  
