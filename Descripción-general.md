@@ -53,11 +53,10 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Administradores| controlan el flujo de reclamos y quejas dentro del sistema| 
 |Dueños|Dueños del producto (Tienen acceso a todo el sistema| 
 
-#¿Donde va a operar el sistema? 
+# 2.4 ¿Dónde va a operar el sistema? 
 ### Para el servidor: 
 * uno
-
-###Para el lado del cliente:
+### Para el cliente:
 * hola
 
 
