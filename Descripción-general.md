@@ -19,10 +19,10 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Dueños|Dueños del producto (Tienen acceso a todo el sistema| 
 
 # 2.4 ¿Dónde va a operar el sistema? 
-### Para el servidor: 
+### 2.4.1 Para el servidor: 
 
-|Componente | Especificación recomendada|
-|---------- | --------------------------|
+|Componente | Especificación|
+|---------- | --------------|
 |Sistema Operativo | Ubuntu Server 22.04 LTS (Linux recomendado para servidores web y APIs)|
 |Memoria RAM | 8 GB mínimo (ideal 16 GB para producción estable)|
 |Almacenamiento (SSD) | 256 GB SSD mínimo (ideal 512 GB si se almacenan muchas evidencias)|
@@ -33,7 +33,7 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 * Debería contar con un firewall y protocolos de seguridad (SSL/TLS).
 * Escalabilidad vertical u horizontal en caso de aumento de usuarios.
 
-### Para el cliente:
+### 2.4.2 Para el cliente:
 
 |Componente | Especificación|
 |---------- | --------------|
