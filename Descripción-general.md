@@ -19,7 +19,7 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Dueños|Dueños del producto (Tienen acceso a todo el sistema| 
 
 # 2.4 ¿Dónde va a operar el sistema? 
-### 2.4.1 Para el servidor: 
+## 2.4.1 Para el servidor: 
 
 |Componente | Especificación|
 |---------- | --------------|
@@ -33,7 +33,7 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 * Debería contar con un firewall y protocolos de seguridad (SSL/TLS).
 * Escalabilidad vertical u horizontal en caso de aumento de usuarios.
 
-### 2.4.2 Para el cliente:
+## 2.4.2 Para el cliente:
 
 |Componente | Especificación|
 |---------- | --------------|
