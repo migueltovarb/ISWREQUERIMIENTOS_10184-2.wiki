@@ -5,43 +5,6 @@ La aplicación web y móvil proporcionará una interfaz intuitiva para los usuar
 # 2.2 Funciones del producto
 Las funciones principales del sistema incluyen:
 
-## Registro de Reclamos y Solicitudes:
-* Formulario digital para crear un nuevo reclamo o solicitud.
-* Selección de categoría de reclamo (facturación, interrupción del servicio, daños, atención al cliente).
-* Adjuntar fotografías, documentos o cualquier tipo de evidencia relevante.
-* Generación automática de un número de ticket único.
-
-## Seguimiento del Reclamo:
-*Consultar el estado del reclamo: pendiente, en proceso, resuelto, cerrado.**
-**Ver línea de tiempo con actualizaciones de estado.**
-**Recibir notificaciones automáticas de cambios.**
-**Permitir comentarios adicionales del cliente en cualquier etapa.**
-
-## Gestión Interna:
-* Panel administrativo para agentes y supervisores.
-* Asignación de reclamos a departamentos específicos de manera automática o manual.
-* Priorización de reclamos de acuerdo a impacto o urgencia.
-* Registro interno de comunicaciones y acciones tomadas.
-
-Notificaciones y Comunicación:
-* Alertas vía correo electrónico, SMS o WhatsApp.
-* Chat interno entre cliente y agente de soporte.
-* Encuesta de satisfacción enviada al cliente una vez resuelto el reclamo.
-
-## Reportes y Analítica:
-* Visualización de estadísticas de reclamos por tipo, tiempo de resolución y agente.
-* Identificación de tendencias de reclamos frecuentes.
-* Evaluación de desempeño de agentes de soporte.
-
-## Gestión de Usuarios:
-* Registro y autenticación segura de usuarios (clientes, empleados, administradores).
-* Definición de roles y permisos de acceso.
-
-## Integraciones:
-* Adjuntar documentos y evidencias.
-* Chat en vivo integrado.
-* API para conectarse a otros sistemas corporativos.
-
 ### DIAGRAMA DE CLASES 
 [image](https://github.com/user-attachments/assets/136c5ecb-ab4b-455b-87b9-1cf06fa97699)
 
@@ -57,8 +20,58 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 
 # 2.4 ¿Dónde va a operar el sistema? 
 ### Para el servidor: 
-* uno
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Componente | Especificación recomendada
+-- | --
+Sistema Operativo | Ubuntu Server 22.04 LTS (Linux recomendado para servidores web y APIs)
+Memoria RAM | 8 GB mínimo (ideal 16 GB para producción estable)
+Almacenamiento (SSD) | 256 GB SSD mínimo (ideal 512 GB si se almacenan muchas evidencias)
+Número de núcleos CPU | 4 núcleos mínimo (ideal 8 núcleos si hay integración con sistemas externos o alta concurrencia)
+Conexión de red | 1 Gbps o superior
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+* Recomendable tener sistema de backups automático (snapshot diarios/semanales).
+* Debería contar con un firewall y protocolos de seguridad (SSL/TLS).
+* Escalabilidad vertical u horizontal en caso de aumento de usuarios.
+
 ### Para el cliente:
-* hola
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Componente | Especificación 
+-- | --
+Sistema Operativo | Windows 10 o superior, macOS 11 o superior, Linux reciente (Ubuntu 20.04+)
+Memoria RAM | 4 GB mínimo (ideal 8 GB para fluidez)
+Almacenamiento (SSD) | 128 GB SSD mínimo (suficiente para navegación y carga de archivos)
+Número de núcleos CPU | 2 núcleos mínimo (ideal 4 núcleos para rendimiento multitarea)
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+### Navegadores web soportado
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Navegador | Versión mínima recomendada
+-- | --
+Google Chrome | Versión 100 o superior
+Mozilla Firefox | Versión 100 o superior
+Microsoft Edge | Versión 100 o superior
+Safari | Versión 14 o superior (en macOS)
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+* Se recomienda que los navegadores estén actualizados para soportar correctamente WebSockets, notificaciones push, y tecnologías modernas (HTML5, CSS3, JavaScript ES6+).
+
+* Para app móvil, sería Android 10+ o iOS 14+
 
 
