@@ -20,20 +20,14 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 
 # 2.4 ¿Dónde va a operar el sistema? 
 ### Para el servidor: 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Componente | Especificación recomendada
--- | --
-Sistema Operativo | Ubuntu Server 22.04 LTS (Linux recomendado para servidores web y APIs)
-Memoria RAM | 8 GB mínimo (ideal 16 GB para producción estable)
-Almacenamiento (SSD) | 256 GB SSD mínimo (ideal 512 GB si se almacenan muchas evidencias)
-Número de núcleos CPU | 4 núcleos mínimo (ideal 8 núcleos si hay integración con sistemas externos o alta concurrencia)
-Conexión de red | 1 Gbps o superior
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+|Componente | Especificación recomendada|
+|---------- | --------------------------|
+|Sistema Operativo | Ubuntu Server 22.04 LTS (Linux recomendado para servidores web y APIs)|
+|Memoria RAM | 8 GB mínimo (ideal 16 GB para producción estable)|
+|Almacenamiento (SSD) | 256 GB SSD mínimo (ideal 512 GB si se almacenan muchas evidencias)|
+|Número de núcleos CPU | 4 núcleos mínimo (ideal 8 núcleos si hay integración con sistemas externos o alta concurrencia)|
+|Conexión de red | 1 Gbps o superior|
 
 * Recomendable tener sistema de backups automático (snapshot diarios/semanales).
 * Debería contar con un firewall y protocolos de seguridad (SSL/TLS).
@@ -41,34 +35,21 @@ Conexión de red | 1 Gbps o superior
 
 ### Para el cliente:
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Componente | Especificación 
--- | --
-Sistema Operativo | Windows 10 o superior, macOS 11 o superior, Linux reciente (Ubuntu 20.04+)
-Memoria RAM | 4 GB mínimo (ideal 8 GB para fluidez)
-Almacenamiento (SSD) | 128 GB SSD mínimo (suficiente para navegación y carga de archivos)
-Número de núcleos CPU | 2 núcleos mínimo (ideal 4 núcleos para rendimiento multitarea)
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+|Componente | Especificación|
+|---------- | --------------|
+|Sistema Operativo | Windows 10 o superior, macOS 11 o superior, Linux reciente (Ubuntu 20.04+)|
+|Memoria RAM | 4 GB mínimo (ideal 8 GB para fluidez)|
+|Almacenamiento (SSD) | 128 GB SSD mínimo (suficiente para navegación y carga de archivos)|
+|Número de núcleos CPU | 2 núcleos mínimo (ideal 4 núcleos para rendimiento multitarea)|
 
 ### Navegadores web soportado
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Navegador | Versión mínima recomendada
--- | --
-Google Chrome | Versión 100 o superior
-Mozilla Firefox | Versión 100 o superior
-Microsoft Edge | Versión 100 o superior
-Safari | Versión 14 o superior (en macOS)
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+|Navegador | Versión mínima recomendada|
+|--------- | --------------------------|
+|Google Chrome | Versión 100 o superior|
+|Mozilla Firefox | Versión 100 o superior|
+|Microsoft Edge | Versión 100 o superior|
+|Safari | Versión 14 o superior (en macOS)|
 
 * Se recomienda que los navegadores estén actualizados para soportar correctamente WebSockets, notificaciones push, y tecnologías modernas (HTML5, CSS3, JavaScript ES6+).
 
