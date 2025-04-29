@@ -6,7 +6,7 @@ La aplicación web y móvil proporcionará una interfaz intuitiva para los usuar
 Las funciones principales del sistema incluyen:
 
 ### DIAGRAMA DE CLASES 
-[image](https://github.com/user-attachments/assets/136c5ecb-ab4b-455b-87b9-1cf06fa97699)
+Imagen diagrama de clases: (https://github.com/user-attachments/assets/5cb4a7a0-ec9f-4296-9262-3d1478ffc538)
 
 
 # 2.3 Clases de usuario y características
