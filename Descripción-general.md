@@ -1,21 +1,21 @@
 # 2.1 Perspectiva del producto
-La aplicación es un sistema nuevo diseñado para operar de forma independiente como plataforma centralizada para el registro, seguimiento y gestión de reclamos y sugerencias por parte de los clientes. No se trata de una evolución de un sistema existente, aunque está diseñada con una arquitectura flexible que permitirá, en el futuro, su integración con sistemas CRM o ERP ya implementados por la empresa.
+> > La aplicación es un sistema nuevo diseñado para operar de forma independiente como plataforma centralizada para el registro, seguimiento y gestión de reclamos y sugerencias por parte de los clientes. No se trata de una evolución de un sistema existente, aunque está diseñada con una arquitectura flexible que permitirá, en el futuro, su integración con sistemas CRM o ERP ya implementados por la empresa.
 
-El sistema proporcionará dos interfaces principales:
+> > El sistema proporcionará dos interfaces principales:
 
-* Una aplicación web y móvil con una interfaz intuitiva, orientada a los usuarios finales para facilitar la creación y consulta de reclamos y sugerencias.
+> > * Una aplicación web y móvil con una interfaz intuitiva, orientada a los usuarios finales para facilitar la creación y consulta de reclamos y sugerencias.
 
-* Un panel de administración robusto para uso interno, que permitirá al personal gestionar los reclamos, generar reportes y mantener contacto con los usuarios.
+> > * Un panel de administración robusto para uso interno, que permitirá al personal gestionar los reclamos, generar reportes y mantener contacto con los usuarios.
 
-Adicionalmente, el sistema incluirá un Chatbot de asistencia virtual 24/7 integrado tanto en la versión web como en la móvil. Este chatbot proporcionará:
+> > Adicionalmente, el sistema incluirá un Chatbot de asistencia virtual 24/7 integrado tanto en la versión web como en la móvil. Este chatbot proporcionará:
 
-* Respuestas automáticas a preguntas frecuentes.
-* Asistencia guiada para el registro de reclamos o sugerencias.
-* Seguimiento de estado de trámites iniciados.
+> > * Respuestas automáticas a preguntas frecuentes.
+> > * Asistencia guiada para el registro de reclamos o sugerencias.
+> > * Seguimiento de estado de trámites iniciados.
 
-El Chatbot también servirá como herramienta para mejorar la experiencia del usuario y reducir la carga operativa del equipo de atención al cliente.
+> > El Chatbot también servirá como herramienta para mejorar la experiencia del usuario y reducir la carga operativa del equipo de atención al cliente.
 
-A futuro, se proyecta la expansión del sistema para incluir funcionalidades adicionales como la recepción de solicitudes de nuevos productos o servicios, consultas comerciales y atención postventa.
+> > A futuro, se proyecta la expansión del sistema para incluir funcionalidades adicionales como la recepción de solicitudes de nuevos productos o servicios, consultas comerciales y atención postventa.
 
 
 
