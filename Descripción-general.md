@@ -19,7 +19,8 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Dueños|Dueños del producto (Tienen acceso a todo el sistema| 
 
 # 2.4 ¿Dónde va a operar el sistema? 
-## 2.4.1 Para el servidor: El servidor donde se desarrolle este producto de software debe contar con las siguientes características. 
+## 2.4.1 Para el servidor: 
+El servidor donde se desarrolle este producto de software debe contar con las siguientes características. 
 
 |Componente | Especificación|
 |---------- | --------------|
@@ -29,11 +30,13 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Número de núcleos CPU | 4 núcleos mínimo (ideal 8 núcleos pata un producción estable)|
 |Conexión de red | 1 Gbps o superior|
 
+### Otros requisitos
 * Recomendable tener sistema de backups automático (snapshot diarios/semanales).
 * Debería contar con un firewall y protocolos de seguridad (SSL/TLS).
 * Escalabilidad vertical u horizontal en caso de aumento de usuarios.
 
 ## 2.4.2 Para el cliente:
+El cliente o usuarios que interactúen con el software deben contar con las siguientes características: 
 
 |Componente | Especificación|
 |---------- | --------------|
@@ -41,6 +44,9 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Memoria RAM | 4 GB mínimo (ideal 8 GB para fluidez)|
 |Almacenamiento (SSD) | 128 GB SSD mínimo (suficiente para navegación y carga de archivos)|
 |Número de núcleos CPU | 2 núcleos mínimo (ideal 4 núcleos para rendimiento multitarea)|
+|Conexión a internet| Mínimo de 5 Mbps de velocidad para un uso fluido del sistema|
+|Resolución de pantalla| 1280x720 píxeles o superior|
+
 
 ### Navegadores web soportado
 
@@ -51,8 +57,10 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Microsoft Edge | Versión 100 o superior|
 |Safari | Versión 14 o superior (en macOS)|
 
+### Otros requisitos: 
 * Se recomienda que los navegadores estén actualizados para soportar correctamente WebSockets, notificaciones push, y tecnologías modernas (HTML5, CSS3, JavaScript ES6+, Django).
-
-* Para app móvil, sería Android 10+ o iOS 14+
+* Habilitación de cookies y JavaScript en el navegador.
+* En caso de usar autenticación en dos pasos, tener acceso a un correo electrónico o dispositivo móvil para recibir códigos.
+* Para app móvil, sería Android 10+ o iOS 13+
 
 
