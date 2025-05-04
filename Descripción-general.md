@@ -36,7 +36,7 @@ El servidor donde se desarrolle este producto de software debe contar con las si
 * Escalabilidad vertical u horizontal en caso de aumento de usuarios.
 
 ## 2.4.2 Para el cliente:
-El cliente o usuarios que interactúen con el software deben contar con las siguientes características: 
+Los clientes o usuarios que interactúen con el software deben contar con las siguientes características: 
 
 |Componente | Especificación|
 |---------- | --------------|
