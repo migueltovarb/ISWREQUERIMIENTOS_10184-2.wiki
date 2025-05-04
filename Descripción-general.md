@@ -82,13 +82,13 @@ A continuación se muestran las restricciones para el equipo de desarrolladores:
 * Como recibir notificaciones o respuestas.
 * Preguntas frecuentes.
 
-### 1. Manual de administrador (PDF y en linea)
+### 2. Manual de administrador (PDF y en linea)
 * Gestión de reclamos y sugerencias.
 * Asignación de casos a responsables.
 * Generación de reportes.
 * Configuración del sistema y usuarios. 
 
-### Chatbot de asistencia en linea 
+### 3. Chatbot de asistencia en linea 
 * Chatbot integrado en la aplicación para responder preguntas frecuentes, guiar al usuario en el uso del sistema y asistir en la creación o seguimiento de reclamos.
 * Disponible el 99.9% del tiempo. 
 
