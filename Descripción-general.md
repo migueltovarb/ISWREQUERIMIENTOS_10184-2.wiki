@@ -3,21 +3,17 @@ La aplicación es un sistema nuevo diseñado para operar de forma independiente 
 
 El sistema proporcionará dos interfaces principales:
 
-Una aplicación web y móvil con una interfaz intuitiva, orientada a los usuarios finales para facilitar la creación y consulta de reclamos y sugerencias.
+* Una aplicación web y móvil con una interfaz intuitiva, orientada a los usuarios finales para facilitar la creación y consulta de reclamos y sugerencias.
 
-Un panel de administración robusto para uso interno, que permitirá al personal gestionar los reclamos, generar reportes y mantener contacto con los usuarios.
+* Un panel de administración robusto para uso interno, que permitirá al personal gestionar los reclamos, generar reportes y mantener contacto con los usuarios.
 
-Adicionalmente, el sistema incluirá un chatbot de asistencia virtual 24/7 integrado tanto en la versión web como en la móvil. Este chatbot proporcionará:
+Adicionalmente, el sistema incluirá un Chatbot de asistencia virtual 24/7 integrado tanto en la versión web como en la móvil. Este chatbot proporcionará:
 
-Respuestas automáticas a preguntas frecuentes.
+* Respuestas automáticas a preguntas frecuentes.
+* Asistencia guiada para el registro de reclamos o sugerencias.
+* Seguimiento de estado de trámites iniciados.
 
-Asistencia guiada para el registro de reclamos o sugerencias.
-
-Seguimiento de estado de trámites iniciados.
-
-Escalamiento a soporte humano, si es necesario.
-
-El chatbot también servirá como herramienta para mejorar la experiencia del usuario y reducir la carga operativa del equipo de atención al cliente.
+El Chatbot también servirá como herramienta para mejorar la experiencia del usuario y reducir la carga operativa del equipo de atención al cliente.
 
 A futuro, se proyecta la expansión del sistema para incluir funcionalidades adicionales como la recepción de solicitudes de nuevos productos o servicios, consultas comerciales y atención postventa.
 
