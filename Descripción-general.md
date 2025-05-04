@@ -19,14 +19,14 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Dueños|Dueños del producto (Tienen acceso a todo el sistema| 
 
 # 2.4 ¿Dónde va a operar el sistema? 
-## 2.4.1 Para el servidor: 
+## 2.4.1 Para el servidor: El servidor donde se desarrolle este producto de software debe contar con las siguientes características. 
 
 |Componente | Especificación|
 |---------- | --------------|
-|Sistema Operativo | Ubuntu Server 22.04 LTS (Linux recomendado para servidores web y APIs)|
+|Sistema Operativo | Ubuntu Server 22.04 LTS o Windows Server 2019/2022|
 |Memoria RAM | 8 GB mínimo (ideal 16 GB para producción estable)|
-|Almacenamiento (SSD) | 256 GB SSD mínimo (ideal 512 GB si se almacenan muchas evidencias)|
-|Número de núcleos CPU | 4 núcleos mínimo (ideal 8 núcleos si hay integración con sistemas externos o alta concurrencia)|
+|Almacenamiento (SSD) | 256 GB SSD mínimo (ideal 512 GB si el producto de software almacena muchas evidencias)|
+|Número de núcleos CPU | 4 núcleos mínimo (ideal 8 núcleos pata un producción estable)|
 |Conexión de red | 1 Gbps o superior|
 
 * Recomendable tener sistema de backups automático (snapshot diarios/semanales).
@@ -51,7 +51,7 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 |Microsoft Edge | Versión 100 o superior|
 |Safari | Versión 14 o superior (en macOS)|
 
-* Se recomienda que los navegadores estén actualizados para soportar correctamente WebSockets, notificaciones push, y tecnologías modernas (HTML5, CSS3, JavaScript ES6+).
+* Se recomienda que los navegadores estén actualizados para soportar correctamente WebSockets, notificaciones push, y tecnologías modernas (HTML5, CSS3, JavaScript ES6+, Django).
 
 * Para app móvil, sería Android 10+ o iOS 14+
 
