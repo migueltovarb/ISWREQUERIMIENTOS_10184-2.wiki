@@ -36,7 +36,7 @@ El servidor donde se desarrolle este producto de software debe contar con las si
 * Escalabilidad vertical u horizontal en caso de aumento de usuarios.
 
 ## 2.4.2 Para el cliente:
-Los clientes o usuarios que interactúen con el software deben contar con las siguientes características: 
+El entorno operativo de los clientes o usuarios que interactúen con el software debe contar con las siguientes características: 
 
 |Componente | Especificación|
 |---------- | --------------|
@@ -62,5 +62,15 @@ Los clientes o usuarios que interactúen con el software deben contar con las si
 * Habilitación de cookies y JavaScript en el navegador.
 * En caso de usar autenticación en dos pasos, tener acceso a un correo electrónico o dispositivo móvil para recibir códigos.
 * Para app móvil, sería Android 10+ o iOS 13+
+
+# 2.5 Restricciones de diseño e implementación
+
+A continuación se muestran las restricciones para el equipo de desarrolladores: 
+* Debe ser desarrollado en lenguaje Python. 
+* Deben usar Django con framework.
+* Debe usar una base de datos tipo SQLite. 
+* La App web debe ser responsive (adaptable a diferentes dispositivos). 
+* El código debe estar escrito en español. 
+
 
 
