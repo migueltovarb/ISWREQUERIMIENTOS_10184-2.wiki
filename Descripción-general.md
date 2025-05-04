@@ -72,5 +72,23 @@ A continuación se muestran las restricciones para el equipo de desarrolladores:
 * La App web debe ser responsive (adaptable a diferentes dispositivos). 
 * El código debe estar escrito en español. 
 
+# 2.6 Documentación de usuario
 
+### 1. Manual de usuario (PDF y en linea)
+* Descripción general del sistema.
+* Proceso de registro e inicio de sesión.
+* Como crear un nuevo reclamo o sugerencia.
+* Como hacer el seguimiento de un reclamo.
+* Como recibir notificaciones o respuestas.
+* Preguntas frecuentes.
+
+### 1. Manual de administrador (PDF y en linea)
+* Gestión de reclamos y sugerencias.
+* Asignación de casos a responsables.
+* Generación de reportes.
+* Configuración del sistema y usuarios. 
+
+### Chatbot de asistencia en linea 
+* Chatbot integrado en la aplicación para responder preguntas frecuentes, guiar al usuario en el uso del sistema y asistir en la creación o seguimiento de reclamos.
+* Disponible el 99.9% del tiempo. 
 
