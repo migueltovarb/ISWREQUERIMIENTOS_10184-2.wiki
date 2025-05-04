@@ -1,6 +1,27 @@
 # 2.1 Perspectiva del producto
-La aplicación es un sistema nuevo y auto-contenido que puede integrarse en el futuro con sistemas CRM o ERP de la empresa. No es una evolución directa de otro sistema. Servirá como plataforma independiente para el registro y gestión de reclamos, con potencial de expansión para incluir otros servicios como solicitudes de nuevos productos o servicios.
-La aplicación web y móvil proporcionará una interfaz intuitiva para los usuarios finales y un panel de administración robusto para el personal interno.
+La aplicación es un sistema nuevo diseñado para operar de forma independiente como plataforma centralizada para el registro, seguimiento y gestión de reclamos y sugerencias por parte de los clientes. No se trata de una evolución de un sistema existente, aunque está diseñada con una arquitectura flexible que permitirá, en el futuro, su integración con sistemas CRM o ERP ya implementados por la empresa.
+
+El sistema proporcionará dos interfaces principales:
+
+Una aplicación web y móvil con una interfaz intuitiva, orientada a los usuarios finales para facilitar la creación y consulta de reclamos y sugerencias.
+
+Un panel de administración robusto para uso interno, que permitirá al personal gestionar los reclamos, generar reportes y mantener contacto con los usuarios.
+
+Adicionalmente, el sistema incluirá un chatbot de asistencia virtual 24/7 integrado tanto en la versión web como en la móvil. Este chatbot proporcionará:
+
+Respuestas automáticas a preguntas frecuentes.
+
+Asistencia guiada para el registro de reclamos o sugerencias.
+
+Seguimiento de estado de trámites iniciados.
+
+Escalamiento a soporte humano, si es necesario.
+
+El chatbot también servirá como herramienta para mejorar la experiencia del usuario y reducir la carga operativa del equipo de atención al cliente.
+
+A futuro, se proyecta la expansión del sistema para incluir funcionalidades adicionales como la recepción de solicitudes de nuevos productos o servicios, consultas comerciales y atención postventa.
+
+
 
 # 2.2 Funciones del producto
 Las funciones principales del sistema incluyen:
