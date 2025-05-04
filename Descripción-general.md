@@ -92,3 +92,18 @@ A continuación se muestran las restricciones para el equipo de desarrolladores:
 * Chatbot integrado en la aplicación para responder preguntas frecuentes, guiar al usuario en el uso del sistema y asistir en la creación o seguimiento de reclamos.
 * Disponible el 99.9% del tiempo. 
 
+# 2.7 Supuestos y dependencias
+
+### 2.7.1 Supuestos 
+* Se supone que los usuarios siempre tendrán acceso a una conexión de red confiable para utilizar la aplicación web.
+* Se supone que habrá personal capacitado disponible para resolver problemas técnicos o asistir a usuarios.
+* Se supone que los usuarios aceptarán las políticas de manejo de datos personales conforme a las leyes locales . 
+* Se supone que habrá personal capacitado disponible para resolver problemas técnicos o asistir a usuarios.
+* Se asume que la base de datos se gestionará en un entorno accesible y seguro, ya sea en la nube o en los servidores del cliente.4
+
+### 2.7.2 Dependencias 
+* Plataformas de Correo o Notificación.
+* Chatbot o Asistente Virtual.
+* Base de Datos Compartida o Centralizada.
+* Frameworks y Bibliotecas. 
+
