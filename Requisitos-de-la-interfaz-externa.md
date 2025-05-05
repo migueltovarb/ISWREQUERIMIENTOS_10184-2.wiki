@@ -70,8 +70,7 @@ Tabla 7.
 |API REST| Utilizado para intercambiar datos entre cliente (web/móvil) y servidor. Formato de mensajes: JSON| 
 |API de WhatsApp| Comunicación directa con el usuario vía mensajes de WhatsApp para alertas sobre cambios de estado, respuestas a reclamos|
 |API de ChatGPT (OpenAI)| Canal de interacción conversacional mediante el Chatbot integrado, respondiendo preguntas frecuentes o guiando al usuario|
-|
-Notificaciones Push| Utiliza servicios como Firebase Cloud Messaging para enviar alertas a dispositivos móviles o navegadores compatibles|
+|Notificaciones Push| Utiliza servicios como Firebase Cloud Messaging para enviar alertas a dispositivos móviles o navegadores compatibles|
 |Navegador Web| Interfaz de acceso principal a la app en computadoras. Compatible con HTML5, CSS3, JavaScript y notificaciones del navegador| 
 |Redes de datos / Wi-Fi| Requisito de conexión a internet para el funcionamiento del sistema| 
 |Seguridad / Cifrado TLS| Toda la comunicación entre cliente y servidor se cifra usando TLS para proteger la privacidad y la integridad de los datos|
