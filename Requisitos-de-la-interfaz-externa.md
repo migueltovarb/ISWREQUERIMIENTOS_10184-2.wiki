@@ -32,6 +32,9 @@ La aplicación contará con dos interfaces principales: una para usuarios finale
 ### Mensajes de error y alertas:
 Se mostrarán mediante notificaciones emergentes ("toast") o cuadros de diálogo.
 
+A continuación se muestra la imagen para la especificación de (fuentes, colores de interfaz, tipo de botones, cajas y formularios). 
+ 
+
 # 3.2 Interfaces de hardware
 Para la comunicación con el software se hará uso de los siguientes componentes de hardware. 
 
