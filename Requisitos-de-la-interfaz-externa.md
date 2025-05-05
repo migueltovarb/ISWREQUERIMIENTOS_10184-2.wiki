@@ -47,6 +47,8 @@ Para la comunicación con el software se hará uso de los siguientes componentes
 # 3.3 Interfaces de software
 El software debe comunicarse con los siguientes sistemas. 
 
+Tabla 5. 
+
 |Nombre| Descripción| 
 |------|------------|
 |Sistema Operativo Web (Windows, macOS, Linux)| Entornos compatibles donde se ejecuta el navegador para acceder a la versión web|
@@ -58,3 +60,4 @@ El software debe comunicarse con los siguientes sistemas.
 |Django| Administra la lógica del servidor, manejo de usuarios, validaciones y procesamiento de los datos| 
 
 # 3.4 Interfaces de comunicación 
+A continuación se presenta la tabla 
