@@ -27,8 +27,9 @@ Imagen diagrama de clases: (https://github.com/user-attachments/assets/5cb4a7a0-
 
 
 # 2.3 Clases de usuario y características
-A continuación se muestra una tabla donde se especifican los usuarios que interactúan con el sistema y sus características  
+A continuación se muestra una tabla donde se especifican los usuarios que interactúan con el sistema y sus características.  
 
+Tabla 1. 
 |NOMBRE|CARACTERISTICA|
 |------|--------------|
 |Clientes|usuario finales que interactuar con el sistema (hacen reclamos y sugerencias)|
@@ -39,6 +40,7 @@ A continuación se muestra una tabla donde se especifican los usuarios que inter
 ## 2.4.1 Para el servidor: 
 El servidor donde se desarrolle este producto de software debe contar con las siguientes características. 
 
+Tabla 2. 
 |Componente | Especificación|
 |---------- | --------------|
 |Sistema Operativo | Ubuntu Server 22.04 LTS o Windows Server 2019/2022|
@@ -55,6 +57,7 @@ El servidor donde se desarrolle este producto de software debe contar con las si
 ## 2.4.2 Para el cliente:
 El entorno operativo de los clientes o usuarios que interactúen con el software debe contar con las siguientes características: 
 
+Tabla 3. 
 |Componente | Especificación|
 |---------- | --------------|
 |Sistema Operativo | Windows 10 o superior, macOS 11 o superior, Linux reciente (Ubuntu 20.04+)|
@@ -67,6 +70,7 @@ El entorno operativo de los clientes o usuarios que interactúen con el software
 
 ### Navegadores web soportado
 
+Tabla 4. 
 |Navegador | Versión mínima recomendada|
 |--------- | --------------------------|
 |Google Chrome | Versión 100 o superior|
