@@ -55,7 +55,6 @@ El software debe comunicarse con los siguientes sistemas.
 |Servicio de Correo Electrónico| Utilizado para enviar correos automáticos con confirmaciones, respuestas a reclamos o estados del mismo|
 |WhatsApp API| Envío de notificaciones automáticas al usuario sobre actualizaciones de reclamos, respuestas y alertas, directamente a su número de WhatsApp| 
 |API de chatGPT| Implementa un Chatbot que ofrece asistencia automática 24/7 para responder preguntas frecuentes y guiar a los usuarios en el proceso de reclamos| 
-
-
+|Django| Administra la lógica del servidor, manejo de usuarios, validaciones y procesamiento de los datos| 
 
 # 3.4 Interfaces de comunicación 
