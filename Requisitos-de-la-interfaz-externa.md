@@ -44,6 +44,18 @@ Para la comunicación con el software se hará uso de los siguientes componentes
 |Cámara| Permite la entrada de información mediante imágenes o videos como soporte de reclamo|
 |Altavoz| Permite la retroalimentación auditiva y lectura de mensajes del Chatbot|
 
-
 # 3.3 Interfaces de software
+El software debe comunicarse con los siguientes sistemas. 
+
+|Nombre| Descripción| 
+|------|------------|
+|Sistema Operativo Web (Windows, macOS, Linux)| Entornos compatibles donde se ejecuta el navegador para acceder a la versión web|
+|Base de datos SQLite| Almacena la información de los reclamos, sugerencias, usuarios, respuestas del personal y estadísticas del sistema|
+|API REST| Interfaz de comunicación entre el frontend (web y móvil) y el backend para enviar y recibir datos sobre nuevos reclamos o actualizaciones|
+|Servicio de Correo Electrónico| Utilizado para enviar correos automáticos con confirmaciones, respuestas a reclamos o estados del mismo|
+|WhatsApp API| Envío de notificaciones automáticas al usuario sobre actualizaciones de reclamos, respuestas y alertas, directamente a su número de WhatsApp| 
+|API de chatGPT| Implementa un Chatbot que ofrece asistencia automática 24/7 para responder preguntas frecuentes y guiar a los usuarios en el proceso de reclamos| 
+
+
+
 # 3.4 Interfaces de comunicación 
