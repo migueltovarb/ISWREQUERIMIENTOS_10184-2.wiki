@@ -1,3 +1,5 @@
+# 4. Características del sistema
+
 ##  4.1 Registro de reclamos y solicitudes
 Tabla 8.
 |ID| Nombre| 
