@@ -35,6 +35,7 @@ Se mostrarán mediante notificaciones emergentes ("toast") o cuadros de diálogo
 # 3.2 Interfaces de hardware
 Para la comunicación con el software se hará uso de los siguientes componentes de hardware. 
 
+Tabla 5. 
 |Tipo| Funcionalidad|
 |----|--------------|
 |Pantalla| Permite visualizar la información de la App|
@@ -47,7 +48,7 @@ Para la comunicación con el software se hará uso de los siguientes componentes
 # 3.3 Interfaces de software
 El software debe comunicarse con los siguientes sistemas. 
 
-Tabla 5. 
+Tabla 6. 
 
 |Nombre| Descripción| 
 |------|------------|
@@ -60,4 +61,17 @@ Tabla 5.
 |Django| Administra la lógica del servidor, manejo de usuarios, validaciones y procesamiento de los datos| 
 
 # 3.4 Interfaces de comunicación 
-A continuación se presenta la tabla 
+A continuación se presentan las interfaces de comunicación en cuanto a protocolo.
+
+Tabla 7. 
+|Nombre| Descripción|
+|------|------------|
+|HTTP/HTTPS| Protocolo principal de comunicación entre el navegador y el servidor. Todas las solicitudes se realizan sobre HTTPS para garantizar la seguridad|
+|API REST| Utilizado para intercambiar datos entre cliente (web/móvil) y servidor. Formato de mensajes: JSON| 
+|API de WhatsApp| Comunicación directa con el usuario vía mensajes de WhatsApp para alertas sobre cambios de estado, respuestas a reclamos|
+|API de ChatGPT (OpenAI)| Canal de interacción conversacional mediante el Chatbot integrado, respondiendo preguntas frecuentes o guiando al usuario|
+|
+Notificaciones Push| Utiliza servicios como Firebase Cloud Messaging para enviar alertas a dispositivos móviles o navegadores compatibles|
+|Navegador Web| Interfaz de acceso principal a la app en computadoras. Compatible con HTML5, CSS3, JavaScript y notificaciones del navegador| 
+|Redes de datos / Wi-Fi| Requisito de conexión a internet para el funcionamiento del sistema| 
+|Seguridad / Cifrado TLS| Toda la comunicación entre cliente y servidor se cifra usando TLS para proteger la privacidad y la integridad de los datos|
