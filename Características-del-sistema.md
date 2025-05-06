@@ -7,52 +7,54 @@ Tabla 8.
 |HU-001| Registro de Reclamos|
 |HU-002| Registro de solicitudes|
 |HU-003| Adjuntar evidencia|
+|HU-004| Visualizar categoría de reclamo| 
+|HU-005| Generar ticket por reclamo| 
 
 ## 4.2 Seguimiento de reclamos
 Tabla 9. 
 |ID| Nombre|
 |--|-------|
-|HU-004|Consultar el Estado del Reclamo|
-|HU-005| Comentarios del Cliente| 
-|HU-006|Historial del Reclamo|
+|HU-006|Consultar el Estado del Reclamo|
+|HU-007| Comentarios del Cliente| 
+|HU-008|Historial del Reclamo|
 
 ## 4.3 Gestión interna de reclamos
 Tabla 10. 
 |ID| Nombre| 
-|HU-007|Vista de Reclamos para Empleados|
-|HU-008|Asignación de Reclamos| 
+|HU-009|Vista de Reclamos para Empleados|
+|HU-010|Asignación de Reclamos| 
 
 ## 4.4 Notificaciones y comunicación
 
 Tabla 11. 
 |ID| Nombre|
 |--|-------|
-|HU-009| Notificaciones de Estado|
-|HU-010| Mensajería Cliente-Agente|
-|HU-011| Encuesta de Satisfacción|
+|HU-011| Notificaciones de Estado|
+|HU-012| Mensajería Cliente-Agente|
+|HU-013| Encuesta de Satisfacción|
 
 ## 4.5 Reportes 
 Tabla 12. 
 |ID| Nombre|
 |--|-------| 
-|HU-012|Estadísticas de Reclamos|
-|HU-013|Generación de Reportes|
+|HU-014|Estadísticas de Reclamos|
+|HU-015|Generación de Reportes|
 
 ## 4.6 Usuarios
 
 Tabla 13.
 |ID| Nombre|
 |--|-------|
-|HU-014|Registro de usuario|
-|HU-015|Inicio de sesión| 
-|HU-016|Control de Roles y Permisos|
+|HU-016|Registro de usuario|
+|HU-017|Inicio de sesión| 
+|HU-018|Control de Roles y Permisos|
 
 ## 4.7 Integraciones y soportes
 Tabla 14. 
 |ID| Nombre| 
 |--|-------|
-|HU-017| Chatbot 24/7|
-|HU-018| Integración con APIs Externas|
+|HU-019| Chatbot 24/7|
+|HU-020| Integración con APIs Externas|
 
 
 
