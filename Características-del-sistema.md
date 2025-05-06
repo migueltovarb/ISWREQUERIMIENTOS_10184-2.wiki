@@ -15,7 +15,7 @@ Tabla 9.
 |ID| Nombre|
 |--|-------|
 |HU-006|Consultar el Estado del Reclamo|
-|HU-007| Comentarios del Cliente| 
+|HU-007| Actualizar estado dereclamos| 
 |HU-008|Historial del Reclamo|
 
 ## 4.3 Gestión interna de reclamos
