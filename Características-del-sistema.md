@@ -21,6 +21,7 @@ Tabla 9.
 ## 4.3 Gestión interna de reclamos
 Tabla 10. 
 |ID| Nombre| 
+|--|-------|
 |HU-009|Vista de Reclamos para Empleados|
 |HU-010|Asignación de Reclamos| 
 
