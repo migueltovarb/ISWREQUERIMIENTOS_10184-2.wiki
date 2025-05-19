@@ -45,6 +45,13 @@ A continuación se presenta una lista de los requisitos no funcionales del siste
 |Usuario que expresa esta restricción| Departamento de sistemas| 
 |Justificación para esta restricción| Para no perder los datos importantes en caso de errores o fallas técnicas|
 
+# 5.3 Restricciones tecnológicas
+||Restricciones de tecnología|
+|--|----------------------|
+|Descripción de la restricción| La plataforma debe poder funcionar desde celulares y computadores|
+|Usuario que expresa esta restricción| Dirección general| 
+|Justificación para esta restricción| La mayoría de los usuarios accede a internet desde su celular, por lo que debe ser accesible desde allí|
+
 # 5.4 Atributos de Calidad del Software
 * Usabilidad: La interfaz debe cumplir con principios de diseño accesible (WCAG 2.1 nivel AA) para personas con discapacidad.
 * Disponibilidad: La plataforma debe estar disponible al menos el 99.5% del tiempo mensual, incluyendo fines de semana y festivos.
