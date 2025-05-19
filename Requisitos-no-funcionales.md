@@ -1,8 +1,8 @@
 A continuación se presenta una lista de los requisitos no funcionales del sistema.
 # 5.1 Objetivos de negocio
-|Objetivo del negocio|
+| |Objetivo del negocio|
 |---|----------------|
-|Descripción del negocio|Control de quejas y reclamos anualmente|
+|Descripción del negocio| Control de quejas y reclamos anualmente|
 
 
 # 5.4 Atributos de Calidad del Software
