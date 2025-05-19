@@ -38,6 +38,13 @@ A continuación se presenta una lista de los requisitos no funcionales del siste
 |Usuario que expresa esta restricción| Dueños | 
 |Justificación para esta restricción| Es necesario cumplir con las leyes para proteger los datos personales y evitar problemas legales|
 
+### Restricción 3. 
+||Restricciones de negocio|
+|--|----------------------|
+|Descripción de la restricción| Debe existir una copia de seguridad de la información todos los días|
+|Usuario que expresa esta restricción| Departamento de sistemas| 
+|Justificación para esta restricción| Para no perder los datos importantes en caso de errores o fallas técnicas|
+
 # 5.4 Atributos de Calidad del Software
 * Usabilidad: La interfaz debe cumplir con principios de diseño accesible (WCAG 2.1 nivel AA) para personas con discapacidad.
 * Disponibilidad: La plataforma debe estar disponible al menos el 99.5% del tiempo mensual, incluyendo fines de semana y festivos.
