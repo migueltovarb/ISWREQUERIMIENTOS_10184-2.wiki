@@ -22,6 +22,22 @@ A continuación se presenta una lista de los requisitos no funcionales del siste
 |Tipo de cumplimiento| 6 meses |
 |Mejora esperada al negocio| Mejora en la comunicación con el cliente y reducción de incertidumbre en el proceso|
 
+# 5.2 restricciones de negocio
+
+### Restricción 1.
+||Restricciones de negocio|
+|--|----------------------|
+|Descripción de la restricción| El sistema debe permitir enviar mensajes por WhatsApp|
+|Usuario que expresa esta restricción| Dueños | 
+|Justificación para esta restricción| Es el medio de comunicación más utilizado por los clientes y facilitará mantenerlos informados|
+
+### Restricción 2. 
+||Restricciones de negocio|
+|--|----------------------|
+|Descripción de la restricción| La información de los clientes debe mantenerse confidencial|
+|Usuario que expresa esta restricción| Dueños | 
+|Justificación para esta restricción| Es necesario cumplir con las leyes para proteger los datos personales y evitar problemas legales|
+
 # 5.4 Atributos de Calidad del Software
 * Usabilidad: La interfaz debe cumplir con principios de diseño accesible (WCAG 2.1 nivel AA) para personas con discapacidad.
 * Disponibilidad: La plataforma debe estar disponible al menos el 99.5% del tiempo mensual, incluyendo fines de semana y festivos.
