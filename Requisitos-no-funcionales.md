@@ -1,11 +1,26 @@
 A continuación se presenta una lista de los requisitos no funcionales del sistema.
 # 5.1 Objetivos de negocio
+
+### Objetivo 1. 
 | |Objetivo de negocio|
 |---|----------------|
-|Descripción del negocio| Gestión administrativa de quejas y reclamos anualmente|
+|Descripción del negocio| Reducción del tiempo promedio de resolución de reclamos en un 25%|
 |Tipo de cumplimiento| 1 año, anualmente|
-|Mejora esperada al negocio| Incremento en el control de reclamos y solicitudes anualmente |
+|Mejora esperada al negocio| Aumento en la satisfacción del cliente y mejora en la reputación de servicio|4
 
+### Objetivo 2. 
+| |Objetivo de negocio|
+|---|----------------|
+|Descripción del negocio| Aumento del 20% en el número de reclamos gestionados por agente|
+|Tipo de cumplimiento| 1 año, anualmente|
+|Mejora esperada al negocio| Mayor eficiencia operativa del personal y reducción de costos de atención|
+
+### Objetivo 3. 
+| |Objetivo de negocio|
+|---|----------------|
+|Descripción del negocio| Envío automático del 100% de notificaciones de estado por correo y WhatsApp|
+|Tipo de cumplimiento| 6 meses |
+|Mejora esperada al negocio| Mejora en la comunicación con el cliente y reducción de incertidumbre en el proceso|
 
 # 5.4 Atributos de Calidad del Software
 * Usabilidad: La interfaz debe cumplir con principios de diseño accesible (WCAG 2.1 nivel AA) para personas con discapacidad.
